@@ -1,0 +1,4 @@
+Action: execute_bash({"command":"cd /app/frontend && yarn add react-fast-marquee lenis > /tmp/yarn.log 2>&1 &"})
+Observation: [stderr] 
+[Command timed out after 120 seconds]
+Exit code: 0

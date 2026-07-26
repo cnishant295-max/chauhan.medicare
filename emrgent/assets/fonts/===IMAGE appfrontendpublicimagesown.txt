@@ -1,0 +1,5 @@
+===IMAGE: /app/frontend/public/images/owner.jpg Image: owner.jpg (159461 bytes) ===END
+
+===IMAGE: /app/frontend/public/images/pharmacist.jpg Image: pharmacist.jpg (147288 bytes) ===END
+
+===IMAGE: /app/frontend/public/images/shop_interior.jpg Image: shop_interior.jpg (137845 bytes) ===END

@@ -1,0 +1,7 @@
+Action: lint_javascript({"path_pattern":"/app/frontend/src"})
+Observation: /app/frontend/src/components/ui/calendar.jsx:59:19: Do not define components during render. React will see a new component type on every render and destroy the entire subtree’s DOM nodes and state (https://reactjs.org/docs/reconciliation.html#elements-of-different-types). Instead, move this component definition out of the parent component “Calendar” and pass data as props. If you want to allow component creation in props, set allowAsProps option to true. [Error/react/no-unstable-nested-components]
+/app/frontend/src/components/ui/calendar.jsx:62:20: Do not define components during render. React will see a new component type on every render and destroy the entire subtree’s DOM nodes and state (https://reactjs.org/docs/reconciliation.html#elements-of-different-types). Instead, move this component definition out of the parent component “Calendar” and pass data as props. If you want to allow component creation in props, set allowAsProps option to true. [Error/react/no-unstable-nested-components]
+/app/frontend/src/components/ui/command.jsx:36:52: Unknown property 'cmdk-input-wrapper' found [Error/react/no-unknown-property]
+/app/frontend/src/sections/Contact.jsx:97:96: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`. [Error/react/no-unescaped-entities]
+
+4 problems

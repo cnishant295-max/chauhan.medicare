@@ -1,0 +1,3 @@
+Let me lint the frontend, verify the sonner component exists, restart backend, and test the API.
+Action: glob_files({"path":"/app/frontend","pattern":"src/components/ui/sonner.*"})
+Observation: No files found matching pattern 'src/components/ui/sonner.*' in /app/frontend

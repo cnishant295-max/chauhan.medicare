@@ -1,0 +1,3 @@
+===IMAGE: /app/frontend/public/images/img7.jpg Image: img7.jpg (123383 bytes) ===END
+
+===IMAGE: /app/frontend/public/images/shop_counter.jpg Image: shop_counter.jpg (172881 bytes) ===END

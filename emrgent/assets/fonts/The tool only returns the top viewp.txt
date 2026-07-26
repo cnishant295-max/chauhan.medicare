@@ -1,0 +1,9 @@
+The tool only returns the top viewport. Let me verify the lower sections render correctly by inspecting the DOM and checking for console errors.
+Action: screenshot_tool({"capture_logs":true,"page_url":"https://pediatric-care-25.preview.emergentagent.com","script":"\ntry:\n    page.set_viewport_size({\"width\": 1280, \"height\": 900})\n    page.goto(page_url, wait_until=\"networkidle\", timeout=60000)\n    page.wait_for_timeout(3000)\n    for sel in [\"#services\",\"#paediatric\",\"#categories\",\"#patient-care\",\"#team\",\"#contact\",\"footer\"]:\n        el = page.query_selector(sel)\n        txt = (el.inner_text()[:70].replace(\"\\n\",\" \") if el else \"MISSING\")\n        print(sel, \"=>\", txt)\n    # count rendered service + category + manifesto cards\n    print(\"services:\", page.eval_on_selector_all(\"[data-testid^='service-card-']\",\"els=>els.length\"))\n    print(\"categories:\", page.eval_on_selector_all(\"[data-testid^='category-']\",\"els=>els.length\"))\n    print(\"manifesto:\", page.eval_on_selector_all(\"[data-testid^='manifesto-']\",\"els=>els.length\"))\n    print(\"team:\", page.eval_on_selector_all(\"[data-testid^='team-']\",\"els=>els.length\"))\n    print(\"map iframe:\", \"yes\" if page.query_selector(\"[data-testid='map-embed']\") else \"no\")\n    # check images loaded\n    print(\"imgs broken:\", page.eval_on_selector_all(\"img\",\"els=>els.filter(i=>!i.complete||i.naturalWidth===0).length\"))\n    page.screenshot(quality=18, full_page=False, type=\"jpeg\")\nexcept Exception as e:\n    print(\"ERROR\", e)\n"})
+Observation: 
+Frontend URL: https://pediatric-care-25.preview.emergentagent.com
+Navigation attempt 1/3 (timeout=10000ms)
+ERROR 'coroutine' object has no attribute 'inner_text'
+Found 1 images
+Analyze the results and take appropriate action.
+Console logs saved: /root/.emergent/automation_output/20260725_164235/console_20260725_164235.log

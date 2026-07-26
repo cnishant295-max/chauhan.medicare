@@ -1,0 +1,5 @@
+Created design_guidelines.json at /app/design_guidelines.json outlining an Awwwards-level design blueprint for Chauhan Medicare Pharmacy & Primary Health Center.
+Specified typography (Cormorant Garamond and Satoshi), an elegant palette (brand_navy, brand_green, etc.), and strict layout instructions like a Kinetic Hero with masked text reveals, numbered manifesto chapters, and an editorial marquee.
+Included precise instructions for the main agent to prioritize framer-motion, Lenis scroll, pill buttons, clipped frames for real photography, and .jsx constraints.
+Found and assigned high-quality placeholder images matching the clinical yet warm brand feel.
+Next Action Items: Main agent to read the JSON file, install required packages (framer-motion, lucide-react, react-fast-marquee, @studio-freight/react-lenis), set up Tailwind, and implement the layout section by section.
